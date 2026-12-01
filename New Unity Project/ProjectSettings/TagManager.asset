@@ -41,6 +41,18 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Background
+    uniqueID: 612617231
+    locked: 0
+  - name: Room
+    uniqueID: 3173559979
+    locked: 0
+  - name: Furniture
+    uniqueID: 2312668599
+    locked: 0
+  - name: VFX
+    uniqueID: 492901001
+    locked: 0
   m_RenderingLayers:
   - Default
   m_MigratedRenderPipelines: []
